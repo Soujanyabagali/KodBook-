@@ -1,0 +1,53 @@
+# Soujanya Bagali
+
+**Contact Information**  
+Bengaluru, Karnataka | soujanyabagali11@gmail.com | 7676785878  
+LinkedIn: https://linkedin.com/in/soujanyabagali | GitHub: https://github.com/soujanyabagali | Portfolio: https://yourportfolio.com  
+
+## Professional Summary
+Passionate full-stack developer with expertise in Python, Java, and React, delivering scalable web applications and machine learning solutions. Experienced in RESTful APIs, frontend-backend integration, and performance optimization for responsive user experiences. Known for adaptability, critical thinking, and collaboration in driving data-driven decisions.  
+
+## Education
+- **Karavali Institute of Technology**, Jan 2021 – May 2025  
+  B.E in Computer Science and Engineering — First Class with Distinction, CGPA: 8.99/10  
+
+- **ICS Mahesh PU College**, June 2020 – May 2021  
+  Senior Secondary (Class 12), Percentage: 86.83%  
+
+- **Swami Vivekanand Vidya Samsthe**, June 2018 – April 2019  
+  Secondary (Class 10), Percentage: 86.72%  
+
+## Key Skills
+- **Full Stack Development**: Python, Java, Flask, Django, React, HTML, CSS, JavaScript  
+- **Machine Learning**: TensorFlow, Keras, Scikit-learn, OpenCV, Pandas, NumPy  
+- **Databases**: MySQL, SQL, Oracle  
+- **APIs & Tools**: REST APIs, Git, GitHub  
+- **Other**: Communication, Collaboration, Problem Solving, Leadership, Critical Thinking  
+
+## Experience
+### Full Stack Training — Kodnest Technology, Bengaluru, Feb 2024 – Sep 2024
+- Developed 5+ full-stack projects using Core Java, Python, and React, enhancing user interface responsiveness by 30%.  
+- Designed and implemented RESTful APIs with authentication, securing data handling for 100+ test users and reducing security vulnerabilities by 25%.  
+
+### AI/Machine Learning Intern — Rooman Technologies, Bengaluru, Sep 2023 – May 2024
+- Built a predictive churn model in Python on IBM Cloud, achieving 85% accuracy and reducing churn risk by 15% for a dataset of 10,000+ records.  
+- Applied advanced feature engineering and evaluation techniques, cutting false positives by 10% and improving model reliability through iterative testing.  
+
+## Projects
+### MealMate – Food Delivery Platform (HTML, CSS, JS, Python, MySQL)  
+**GitHub**: https://github.com/soujanyabagali/mealmate  
+- Developed a web app with menu browsing, cart functionality, and order tracking, supporting real-time updates for 200+ concurrent users.  
+- Implemented secure user authentication and an admin dashboard, reducing login errors by 20% and enabling efficient order management.  
+
+### Blood Group Detection Using Fingerprint (Python, TensorFlow/Keras, OpenCV)  
+**GitHub**: https://github.com/soujanyabagali/blood-detection  
+- Engineered a CNN using TensorFlow/Keras to classify blood groups with 90% accuracy, processing 1,000+ images.  
+- Applied OpenCV for image preprocessing and integrated with a real-time backend, improving detection speed by 40%.  
+
+## Certificates
+- AI Foundations Associate, Oracle University, Aug 2023  
+- Python 101 for Data Science, IBM, June 2023  
+- Machine Learning, Take It Smart, Nov 2023  
+- Full Stack Programming (HTML, CSS, Java, JS), Udemy, July 2023  
+- AI & Machine Learning Certificate, Rooman Technologies Pvt. Ltd., May 2024  
+- TCS Career Edge – Young Professional, TCS iON, July 2023
